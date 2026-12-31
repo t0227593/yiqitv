@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "17.1",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v17.1.apk",
-  "notes": "Top transcript bar"
+  "versionCode": 180,
+  "versionName": "18.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v18.0.apk",
+  "notes": "Bottom chat dock, no popup"
 }
