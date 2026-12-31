@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "15.3",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v15.3.apk",
-  "notes": "Update mirrors + error detail"
+  "versionCode": 170,
+  "versionName": "17.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v17.0.apk",
+  "notes": "Brain replies spoken aloud"
 }
