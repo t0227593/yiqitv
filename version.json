@@ -1,6 +1,6 @@
 {
-  "versionCode": 203,
-  "versionName": "20.3",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v20.3.apk",
-  "notes": "Brain injection fix"
+  "versionCode": 210,
+  "versionName": "21.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v21.0.apk",
+  "notes": "Brain engine rewrite"
 }
