@@ -1,6 +1,6 @@
 {
-  "versionCode": 231,
-  "versionName": "23.1",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v23.1.apk",
-  "notes": "Relay fix"
+  "versionCode": 232,
+  "versionName": "23.2",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v23.2.apk",
+  "notes": "Relay realtime"
 }
