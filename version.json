@@ -1,6 +1,6 @@
 {
-  "versionCode": 380,
-  "versionName": "38.0",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v38.0.apk",
-  "notes": "in-app UI search"
+  "versionCode": 400,
+  "versionName": "40.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v40.0.apk",
+  "notes": "retrieve window content"
 }
