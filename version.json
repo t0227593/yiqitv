@@ -1,6 +1,6 @@
 {
-  "versionCode": 290,
-  "versionName": "29.0",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v29.0.apk",
-  "notes": "Anomaly fixes"
+  "versionCode": 300,
+  "versionName": "30.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.0.apk",
+  "notes": "Floating standby robot"
 }
