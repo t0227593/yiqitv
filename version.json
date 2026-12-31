@@ -1,6 +1,6 @@
 {
-  "versionCode": 320,
-  "versionName": "32.0",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v32.0.apk",
-  "notes": "MENU calls Xiaoyuan everywhere"
+  "versionCode": 330,
+  "versionName": "33.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v33.0.apk",
+  "notes": "MENU keycode fix"
 }
