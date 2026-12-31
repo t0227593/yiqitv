@@ -1,6 +1,6 @@
 {
-  "versionCode": 340,
-  "versionName": "34.0",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v34.0.apk",
-  "notes": "MENU key 206 intercept"
+  "versionCode": 350,
+  "versionName": "35.0",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v35.0.apk",
+  "notes": "MENU overlay voice in app"
 }
