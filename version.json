@@ -1,6 +1,6 @@
 {
-  "versionCode": 312,
-  "versionName": "30.12",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.12.apk",
-  "notes": "direct brain, no intermediate prompt"
+  "versionCode": 313,
+  "versionName": "30.13",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.13.apk",
+  "notes": "human-speed voice queue zero gap"
 }
