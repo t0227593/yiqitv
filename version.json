@@ -1,6 +1,6 @@
 {
-  "versionCode": 314,
-  "versionName": "30.14",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.14.apk",
-  "notes": "subtitle voice sync"
+  "versionCode": 315,
+  "versionName": "30.15",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.15.apk",
+  "notes": "interruptible dialogue like Gemini Live"
 }
