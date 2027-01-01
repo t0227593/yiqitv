@@ -1,6 +1,6 @@
 {
-  "versionCode": 295,
-  "versionName": "29.5",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v29.5.apk",
-  "notes": "taiwan voice fix"
+  "versionCode": 296,
+  "versionName": "29.6",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v29.6.apk",
+  "notes": "cloud voice component"
 }
