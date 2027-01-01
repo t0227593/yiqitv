@@ -1,6 +1,6 @@
 {
-  "versionCode": 316,
-  "versionName": "30.16",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.16.apk",
-  "notes": "accessibility self-repair for INFO search"
+  "versionCode": 317,
+  "versionName": "30.17",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.17.apk",
+  "notes": "INFO search clear before pinyin"
 }
