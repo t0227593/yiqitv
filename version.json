@@ -1,6 +1,6 @@
 {
-  "versionCode": 311,
-  "versionName": "30.11",
-  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.11.apk",
-  "notes": "SAY debug logging"
+  "versionCode": 312,
+  "versionName": "30.12",
+  "apkUrl": "https://raw.githubusercontent.com/t0227593/yiqitv/main/YiqiTV_v30.12.apk",
+  "notes": "direct brain, no intermediate prompt"
 }
